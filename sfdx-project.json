@@ -1,0 +1,11 @@
+{
+  "name": "Property-Maintenance-Request-Tracking",
+  "packageDirectories": [
+    {
+      "path": "metadata",
+      "default": true
+    }
+  ],
+  "namespace": "",
+  "sourceApiVersion": "65.0"
+}
